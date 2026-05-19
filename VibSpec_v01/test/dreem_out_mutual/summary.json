@@ -1,0 +1,56 @@
+[
+  {
+    "state": 1,
+    "var_gas_eV2": 0.02527645123399555,
+    "var_sol_eV2": 0.02024427581572145,
+    "lambda_mol_variance_eV": 0.492149389930067,
+    "lambda_mol_modes_eV": 0.23577297968756286,
+    "lambda_env_eV": 0.1583965934083356,
+    "lambda_total_eV": 0.39416957309589845,
+    "center_mode": "auto",
+    "E_vertical_eV": 2.8323115277777777,
+    "epsilon_j_eV": 2.438141954681879,
+    "solvatochromic_shift_eV": -0.05489520555555538,
+    "solvatochromic_shift_nm": 8.324098276081884,
+    "osc_mean": 0.1701770833333333,
+    "osc_std": 0.05316727888721439,
+    "osc_cv": 0.3124232584423445,
+    "osc_single_value": false,
+    "outputs": {
+      "gmol_csv": "dreem_out_mutual/g_mol_S1.csv",
+      "gtot_csv": "dreem_out_mutual/g_total_S1.csv",
+      "modes_csv": "dreem_out_mutual/modes_S1.csv",
+      "spectrum_csv": "dreem_out_mutual/spectrum_S1.csv",
+      "spectrum_png": "dreem_out_mutual/spectrum_S1.png",
+      "spectrum_nm_csv": "dreem_out_mutual/spectrum_S1_nm.csv",
+      "spectrum_nm_png": "dreem_out_mutual/spectrum_S1_nm.png"
+    }
+  },
+  {
+    "state": 2,
+    "var_gas_eV2": 0.01795485672606222,
+    "var_sol_eV2": 0.04738236760594788,
+    "lambda_mol_variance_eV": 0.34959305411230646,
+    "lambda_mol_modes_eV": 0.13598789614467627,
+    "lambda_env_eV": 0.7865784520674599,
+    "lambda_total_eV": 0.9225663482121361,
+    "center_mode": "auto",
+    "E_vertical_eV": 3.3642001492537315,
+    "epsilon_j_eV": 2.441633801041595,
+    "solvatochromic_shift_eV": 0.2728430825870647,
+    "solvatochromic_shift_nm": -32.53146608250569,
+    "osc_mean": 0.22936343283582092,
+    "osc_std": 0.08586924330879243,
+    "osc_cv": 0.3743807033541302,
+    "osc_single_value": false,
+    "outputs": {
+      "gmol_csv": "dreem_out_mutual/g_mol_S2.csv",
+      "gtot_csv": "dreem_out_mutual/g_total_S2.csv",
+      "modes_csv": "dreem_out_mutual/modes_S2.csv",
+      "spectrum_csv": "dreem_out_mutual/spectrum_S2.csv",
+      "spectrum_png": "dreem_out_mutual/spectrum_S2.png",
+      "spectrum_nm_csv": "dreem_out_mutual/spectrum_S2_nm.csv",
+      "spectrum_nm_png": "dreem_out_mutual/spectrum_S2_nm.png"
+    }
+  }
+]
